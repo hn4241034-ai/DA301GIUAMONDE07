@@ -1,0 +1,1784 @@
+{
+  "run_id": "RUN-20261205-135313-74D456",
+  "generated_at": "2026-12-05T13:53:20.415472+00:00",
+  "validation_status": "VALIDATED",
+  "same_store_scope": {
+    "common_store_count": 30,
+    "common_stores": [
+      "U001",
+      "U002",
+      "U003",
+      "U004",
+      "U005",
+      "U006",
+      "U007",
+      "U008",
+      "U009",
+      "U010",
+      "U011",
+      "U012",
+      "U013",
+      "U014",
+      "U015",
+      "U016",
+      "U017",
+      "U018",
+      "U019",
+      "U020",
+      "U021",
+      "U022",
+      "U023",
+      "U024",
+      "U025",
+      "U026",
+      "U027",
+      "U028",
+      "U029",
+      "U030"
+    ],
+    "q3_only_stores": [],
+    "q4_only_stores": [],
+    "q3_clean_tx_count": 11429,
+    "q3_completed_tx_count": 10167,
+    "q4_clean_tx_count": 11326,
+    "q4_completed_tx_count": 9767
+  },
+  "total_q3_gross_profit": "640899766",
+  "total_q4_gross_profit": "390332128",
+  "total_delta_gross_profit": "-250567638",
+  "cross_dimension_summation_prohibited": true,
+  "decompositions": {
+    "store_id": {
+      "dimension": "store_id",
+      "available": true,
+      "group_count": 30,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "U023",
+          "q3_gross_profit": "23894990",
+          "q4_gross_profit": "9433226",
+          "delta_gross_profit": "-14461764",
+          "delta_pct": "-0.605222",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.057716",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U017",
+          "q3_gross_profit": "21194115",
+          "q4_gross_profit": "7118583",
+          "delta_gross_profit": "-14075532",
+          "delta_pct": "-0.664125",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.056175",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U008",
+          "q3_gross_profit": "24469057",
+          "q4_gross_profit": "11415938",
+          "delta_gross_profit": "-13053119",
+          "delta_pct": "-0.533454",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.052094",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U029",
+          "q3_gross_profit": "20819724",
+          "q4_gross_profit": "8177673",
+          "delta_gross_profit": "-12642051",
+          "delta_pct": "-0.607215",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.050454",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U020",
+          "q3_gross_profit": "23445149",
+          "q4_gross_profit": "10824581",
+          "delta_gross_profit": "-12620568",
+          "delta_pct": "-0.538302",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.050368",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U012",
+          "q3_gross_profit": "25493997",
+          "q4_gross_profit": "12984051",
+          "delta_gross_profit": "-12509946",
+          "delta_pct": "-0.490702",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.049926",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U005",
+          "q3_gross_profit": "19971476",
+          "q4_gross_profit": "8696861",
+          "delta_gross_profit": "-11274615",
+          "delta_pct": "-0.564536",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.044996",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U026",
+          "q3_gross_profit": "22755624",
+          "q4_gross_profit": "11537303",
+          "delta_gross_profit": "-11218321",
+          "delta_pct": "-0.492991",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.044772",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U002",
+          "q3_gross_profit": "19403839",
+          "q4_gross_profit": "9709266",
+          "delta_gross_profit": "-9694573",
+          "delta_pct": "-0.499621",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.038690",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U014",
+          "q3_gross_profit": "19659694",
+          "q4_gross_profit": "10359378",
+          "delta_gross_profit": "-9300316",
+          "delta_pct": "-0.473065",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.037117",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U004",
+          "q3_gross_profit": "25084357",
+          "q4_gross_profit": "16241789",
+          "delta_gross_profit": "-8842568",
+          "delta_pct": "-0.352513",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.035290",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U024",
+          "q3_gross_profit": "24136254",
+          "q4_gross_profit": "15395510",
+          "delta_gross_profit": "-8740744",
+          "delta_pct": "-0.362142",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.034884",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U011",
+          "q3_gross_profit": "19794125",
+          "q4_gross_profit": "11057782",
+          "delta_gross_profit": "-8736343",
+          "delta_pct": "-0.441360",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.034866",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U019",
+          "q3_gross_profit": "20914539",
+          "q4_gross_profit": "12401419",
+          "delta_gross_profit": "-8513120",
+          "delta_pct": "-0.407043",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.033975",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U016",
+          "q3_gross_profit": "22724683",
+          "q4_gross_profit": "14266936",
+          "delta_gross_profit": "-8457747",
+          "delta_pct": "-0.372183",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.033754",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U003",
+          "q3_gross_profit": "22199527",
+          "q4_gross_profit": "14012751",
+          "delta_gross_profit": "-8186776",
+          "delta_pct": "-0.368782",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.032673",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U009",
+          "q3_gross_profit": "20482866",
+          "q4_gross_profit": "12496322",
+          "delta_gross_profit": "-7986544",
+          "delta_pct": "-0.389913",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.031874",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U022",
+          "q3_gross_profit": "21725448",
+          "q4_gross_profit": "14463613",
+          "delta_gross_profit": "-7261835",
+          "delta_pct": "-0.334255",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.028982",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U025",
+          "q3_gross_profit": "20542000",
+          "q4_gross_profit": "13328955",
+          "delta_gross_profit": "-7213045",
+          "delta_pct": "-0.351136",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.028787",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U027",
+          "q3_gross_profit": "21780248",
+          "q4_gross_profit": "14674834",
+          "delta_gross_profit": "-7105414",
+          "delta_pct": "-0.326232",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.028357",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U028",
+          "q3_gross_profit": "21310898",
+          "q4_gross_profit": "14847081",
+          "delta_gross_profit": "-6463817",
+          "delta_pct": "-0.303310",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.025797",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U021",
+          "q3_gross_profit": "22121570",
+          "q4_gross_profit": "16250434",
+          "delta_gross_profit": "-5871136",
+          "delta_pct": "-0.265403",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.023431",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U010",
+          "q3_gross_profit": "18639413",
+          "q4_gross_profit": "12879192",
+          "delta_gross_profit": "-5760221",
+          "delta_pct": "-0.309034",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.022989",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U006",
+          "q3_gross_profit": "19901996",
+          "q4_gross_profit": "14405249",
+          "delta_gross_profit": "-5496747",
+          "delta_pct": "-0.276191",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.021937",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U013",
+          "q3_gross_profit": "20583462",
+          "q4_gross_profit": "15421922",
+          "delta_gross_profit": "-5161540",
+          "delta_pct": "-0.250762",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.020599",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U030",
+          "q3_gross_profit": "20617046",
+          "q4_gross_profit": "15877441",
+          "delta_gross_profit": "-4739605",
+          "delta_pct": "-0.229888",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.018915",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U007",
+          "q3_gross_profit": "18432068",
+          "q4_gross_profit": "13868084",
+          "delta_gross_profit": "-4563984",
+          "delta_pct": "-0.247611",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.018215",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U018",
+          "q3_gross_profit": "19688295",
+          "q4_gross_profit": "15288389",
+          "delta_gross_profit": "-4399906",
+          "delta_pct": "-0.223478",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.017560",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U015",
+          "q3_gross_profit": "18631589",
+          "q4_gross_profit": "14363765",
+          "delta_gross_profit": "-4267824",
+          "delta_pct": "-0.229064",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.017033",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "U001",
+          "q3_gross_profit": "20481717",
+          "q4_gross_profit": "18533800",
+          "delta_gross_profit": "-1947917",
+          "delta_pct": "-0.095105",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007774",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "category": {
+      "dimension": "category",
+      "available": true,
+      "group_count": 4,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "VEGETABLE",
+          "q3_gross_profit": "165077249",
+          "q4_gross_profit": "64699171",
+          "delta_gross_profit": "-100378078",
+          "delta_pct": "-0.608067",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.400603",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "MEAT",
+          "q3_gross_profit": "163122906",
+          "q4_gross_profit": "109023281",
+          "delta_gross_profit": "-54099625",
+          "delta_pct": "-0.331649",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.215908",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "DAIRY",
+          "q3_gross_profit": "157951619",
+          "q4_gross_profit": "106903214",
+          "delta_gross_profit": "-51048405",
+          "delta_pct": "-0.323190",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.203731",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "FRUIT",
+          "q3_gross_profit": "154747992",
+          "q4_gross_profit": "109706462",
+          "delta_gross_profit": "-45041530",
+          "delta_pct": "-0.291064",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.179758",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "product_id": {
+      "dimension": "product_id",
+      "available": true,
+      "group_count": 120,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "P013",
+          "q3_gross_profit": "7706566",
+          "q4_gross_profit": "712818",
+          "delta_gross_profit": "-6993748",
+          "delta_pct": "-0.907505",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.027912",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P053",
+          "q3_gross_profit": "6668912",
+          "q4_gross_profit": "659309",
+          "delta_gross_profit": "-6009603",
+          "delta_pct": "-0.901137",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.023984",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P033",
+          "q3_gross_profit": "8309408",
+          "q4_gross_profit": "3045180",
+          "delta_gross_profit": "-5264228",
+          "delta_pct": "-0.633526",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.021009",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P097",
+          "q3_gross_profit": "7528441",
+          "q4_gross_profit": "2291187",
+          "delta_gross_profit": "-5237254",
+          "delta_pct": "-0.695662",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.020902",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P082",
+          "q3_gross_profit": "7061831",
+          "q4_gross_profit": "2204091",
+          "delta_gross_profit": "-4857740",
+          "delta_pct": "-0.687887",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.019387",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P041",
+          "q3_gross_profit": "6658103",
+          "q4_gross_profit": "2023240",
+          "delta_gross_profit": "-4634863",
+          "delta_pct": "-0.696124",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.018497",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P113",
+          "q3_gross_profit": "7098881",
+          "q4_gross_profit": "2587738",
+          "delta_gross_profit": "-4511143",
+          "delta_pct": "-0.635472",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.018004",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P089",
+          "q3_gross_profit": "8095559",
+          "q4_gross_profit": "3675831",
+          "delta_gross_profit": "-4419728",
+          "delta_pct": "-0.545945",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.017639",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P096",
+          "q3_gross_profit": "8271464",
+          "q4_gross_profit": "4010840",
+          "delta_gross_profit": "-4260624",
+          "delta_pct": "-0.515099",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.017004",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P085",
+          "q3_gross_profit": "6643702",
+          "q4_gross_profit": "2401892",
+          "delta_gross_profit": "-4241810",
+          "delta_pct": "-0.638471",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.016929",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P049",
+          "q3_gross_profit": "5977202",
+          "q4_gross_profit": "1916562",
+          "delta_gross_profit": "-4060640",
+          "delta_pct": "-0.679355",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.016206",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P016",
+          "q3_gross_profit": "7455262",
+          "q4_gross_profit": "3546723",
+          "delta_gross_profit": "-3908539",
+          "delta_pct": "-0.524266",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.015599",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P021",
+          "q3_gross_profit": "5622750",
+          "q4_gross_profit": "1735293",
+          "delta_gross_profit": "-3887457",
+          "delta_pct": "-0.691380",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.015515",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P069",
+          "q3_gross_profit": "6079104",
+          "q4_gross_profit": "2295428",
+          "delta_gross_profit": "-3783676",
+          "delta_pct": "-0.622407",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.015100",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P025",
+          "q3_gross_profit": "7197341",
+          "q4_gross_profit": "3484073",
+          "delta_gross_profit": "-3713268",
+          "delta_pct": "-0.515922",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.014819",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P083",
+          "q3_gross_profit": "6867284",
+          "q4_gross_profit": "3220764",
+          "delta_gross_profit": "-3646520",
+          "delta_pct": "-0.530999",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.014553",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P017",
+          "q3_gross_profit": "7159570",
+          "q4_gross_profit": "3580635",
+          "delta_gross_profit": "-3578935",
+          "delta_pct": "-0.499881",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.014283",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P065",
+          "q3_gross_profit": "5043624",
+          "q4_gross_profit": "1488420",
+          "delta_gross_profit": "-3555204",
+          "delta_pct": "-0.704891",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.014189",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P098",
+          "q3_gross_profit": "7225324",
+          "q4_gross_profit": "3731387",
+          "delta_gross_profit": "-3493937",
+          "delta_pct": "-0.483568",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013944",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P063",
+          "q3_gross_profit": "5366334",
+          "q4_gross_profit": "1884818",
+          "delta_gross_profit": "-3481516",
+          "delta_pct": "-0.648770",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013895",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P061",
+          "q3_gross_profit": "6522297",
+          "q4_gross_profit": "3044043",
+          "delta_gross_profit": "-3478254",
+          "delta_pct": "-0.533287",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013881",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P095",
+          "q3_gross_profit": "6927837",
+          "q4_gross_profit": "3460033",
+          "delta_gross_profit": "-3467804",
+          "delta_pct": "-0.500561",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013840",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P101",
+          "q3_gross_profit": "4748532",
+          "q4_gross_profit": "1315852",
+          "delta_gross_profit": "-3432680",
+          "delta_pct": "-0.722893",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013700",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P008",
+          "q3_gross_profit": "6751997",
+          "q4_gross_profit": "3351967",
+          "delta_gross_profit": "-3400030",
+          "delta_pct": "-0.503559",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013569",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P105",
+          "q3_gross_profit": "6831988",
+          "q4_gross_profit": "3478236",
+          "delta_gross_profit": "-3353752",
+          "delta_pct": "-0.490890",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013385",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P043",
+          "q3_gross_profit": "7751170",
+          "q4_gross_profit": "4417548",
+          "delta_gross_profit": "-3333622",
+          "delta_pct": "-0.430080",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013304",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P107",
+          "q3_gross_profit": "8246899",
+          "q4_gross_profit": "4915550",
+          "delta_gross_profit": "-3331349",
+          "delta_pct": "-0.403952",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013295",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P035",
+          "q3_gross_profit": "8689626",
+          "q4_gross_profit": "5424120",
+          "delta_gross_profit": "-3265506",
+          "delta_pct": "-0.375794",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.013032",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P093",
+          "q3_gross_profit": "5281698",
+          "q4_gross_profit": "2093255",
+          "delta_gross_profit": "-3188443",
+          "delta_pct": "-0.603678",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.012725",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P050",
+          "q3_gross_profit": "6617560",
+          "q4_gross_profit": "3489903",
+          "delta_gross_profit": "-3127657",
+          "delta_pct": "-0.472630",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.012482",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P006",
+          "q3_gross_profit": "7564128",
+          "q4_gross_profit": "4441168",
+          "delta_gross_profit": "-3122960",
+          "delta_pct": "-0.412865",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.012464",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P110",
+          "q3_gross_profit": "4916168",
+          "q4_gross_profit": "1944640",
+          "delta_gross_profit": "-2971528",
+          "delta_pct": "-0.604440",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.011859",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P077",
+          "q3_gross_profit": "5312472",
+          "q4_gross_profit": "2521746",
+          "delta_gross_profit": "-2790726",
+          "delta_pct": "-0.525316",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.011138",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P120",
+          "q3_gross_profit": "5618437",
+          "q4_gross_profit": "2828079",
+          "delta_gross_profit": "-2790358",
+          "delta_pct": "-0.496643",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.011136",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P015",
+          "q3_gross_profit": "6665124",
+          "q4_gross_profit": "3954840",
+          "delta_gross_profit": "-2710284",
+          "delta_pct": "-0.406637",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010817",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P078",
+          "q3_gross_profit": "5645324",
+          "q4_gross_profit": "2990080",
+          "delta_gross_profit": "-2655244",
+          "delta_pct": "-0.470344",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010597",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P103",
+          "q3_gross_profit": "5318318",
+          "q4_gross_profit": "2675350",
+          "delta_gross_profit": "-2642968",
+          "delta_pct": "-0.496956",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010548",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P073",
+          "q3_gross_profit": "3803673",
+          "q4_gross_profit": "1193135",
+          "delta_gross_profit": "-2610538",
+          "delta_pct": "-0.686320",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010418",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P115",
+          "q3_gross_profit": "7163417",
+          "q4_gross_profit": "4566071",
+          "delta_gross_profit": "-2597346",
+          "delta_pct": "-0.362585",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010366",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P020",
+          "q3_gross_profit": "5314332",
+          "q4_gross_profit": "2733508",
+          "delta_gross_profit": "-2580824",
+          "delta_pct": "-0.485635",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010300",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P104",
+          "q3_gross_profit": "7496709",
+          "q4_gross_profit": "4945520",
+          "delta_gross_profit": "-2551189",
+          "delta_pct": "-0.340308",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.010182",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P084",
+          "q3_gross_profit": "5493195",
+          "q4_gross_profit": "2990140",
+          "delta_gross_profit": "-2503055",
+          "delta_pct": "-0.455665",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009990",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P001",
+          "q3_gross_profit": "4047438",
+          "q4_gross_profit": "1569869",
+          "delta_gross_profit": "-2477569",
+          "delta_pct": "-0.612133",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009888",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P057",
+          "q3_gross_profit": "4794024",
+          "q4_gross_profit": "2346912",
+          "delta_gross_profit": "-2447112",
+          "delta_pct": "-0.510451",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009766",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P116",
+          "q3_gross_profit": "7864557",
+          "q4_gross_profit": "5456676",
+          "delta_gross_profit": "-2407881",
+          "delta_pct": "-0.306169",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009610",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P030",
+          "q3_gross_profit": "4936350",
+          "q4_gross_profit": "2587877",
+          "delta_gross_profit": "-2348473",
+          "delta_pct": "-0.475751",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009373",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P031",
+          "q3_gross_profit": "5311568",
+          "q4_gross_profit": "2973222",
+          "delta_gross_profit": "-2338346",
+          "delta_pct": "-0.440236",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009332",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P059",
+          "q3_gross_profit": "6597527",
+          "q4_gross_profit": "4269081",
+          "delta_gross_profit": "-2328446",
+          "delta_pct": "-0.352927",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009293",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P056",
+          "q3_gross_profit": "4859812",
+          "q4_gross_profit": "2561492",
+          "delta_gross_profit": "-2298320",
+          "delta_pct": "-0.472924",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.009172",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P047",
+          "q3_gross_profit": "4794144",
+          "q4_gross_profit": "2546064",
+          "delta_gross_profit": "-2248080",
+          "delta_pct": "-0.468922",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008972",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P111",
+          "q3_gross_profit": "5033199",
+          "q4_gross_profit": "2793757",
+          "delta_gross_profit": "-2239442",
+          "delta_pct": "-0.444934",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008937",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P081",
+          "q3_gross_profit": "3146976",
+          "q4_gross_profit": "1001452",
+          "delta_gross_profit": "-2145524",
+          "delta_pct": "-0.681773",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008563",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P037",
+          "q3_gross_profit": "3805178",
+          "q4_gross_profit": "1697003",
+          "delta_gross_profit": "-2108175",
+          "delta_pct": "-0.554028",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008414",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P058",
+          "q3_gross_profit": "5875270",
+          "q4_gross_profit": "3786242",
+          "delta_gross_profit": "-2089028",
+          "delta_pct": "-0.355563",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008337",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P038",
+          "q3_gross_profit": "4741444",
+          "q4_gross_profit": "2729660",
+          "delta_gross_profit": "-2011784",
+          "delta_pct": "-0.424298",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.008029",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P045",
+          "q3_gross_profit": "3180126",
+          "q4_gross_profit": "1186940",
+          "delta_gross_profit": "-1993186",
+          "delta_pct": "-0.626763",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007955",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P009",
+          "q3_gross_profit": "3673650",
+          "q4_gross_profit": "1715382",
+          "delta_gross_profit": "-1958268",
+          "delta_pct": "-0.533058",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007815",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P068",
+          "q3_gross_profit": "5804691",
+          "q4_gross_profit": "3853872",
+          "delta_gross_profit": "-1950819",
+          "delta_pct": "-0.336076",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007786",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P004",
+          "q3_gross_profit": "5075036",
+          "q4_gross_profit": "3137916",
+          "delta_gross_profit": "-1937120",
+          "delta_pct": "-0.381696",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007731",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P054",
+          "q3_gross_profit": "4090952",
+          "q4_gross_profit": "2192844",
+          "delta_gross_profit": "-1898108",
+          "delta_pct": "-0.463977",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007575",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P114",
+          "q3_gross_profit": "5542544",
+          "q4_gross_profit": "3682744",
+          "delta_gross_profit": "-1859800",
+          "delta_pct": "-0.335550",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007422",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P044",
+          "q3_gross_profit": "6907734",
+          "q4_gross_profit": "5066222",
+          "delta_gross_profit": "-1841512",
+          "delta_pct": "-0.266587",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007349",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P071",
+          "q3_gross_profit": "7887143",
+          "q4_gross_profit": "6106115",
+          "delta_gross_profit": "-1781028",
+          "delta_pct": "-0.225814",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007108",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P002",
+          "q3_gross_profit": "3968616",
+          "q4_gross_profit": "2203572",
+          "delta_gross_profit": "-1765044",
+          "delta_pct": "-0.444751",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.007044",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P007",
+          "q3_gross_profit": "6329721",
+          "q4_gross_profit": "4632269",
+          "delta_gross_profit": "-1697452",
+          "delta_pct": "-0.268172",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006774",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P117",
+          "q3_gross_profit": "2961078",
+          "q4_gross_profit": "1269014",
+          "delta_gross_profit": "-1692064",
+          "delta_pct": "-0.571435",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006753",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P028",
+          "q3_gross_profit": "4452341",
+          "q4_gross_profit": "2763691",
+          "delta_gross_profit": "-1688650",
+          "delta_pct": "-0.379272",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006739",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P032",
+          "q3_gross_profit": "5109847",
+          "q4_gross_profit": "3427004",
+          "delta_gross_profit": "-1682843",
+          "delta_pct": "-0.329333",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006716",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P052",
+          "q3_gross_profit": "6866015",
+          "q4_gross_profit": "5226696",
+          "delta_gross_profit": "-1639319",
+          "delta_pct": "-0.238758",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006542",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P051",
+          "q3_gross_profit": "6814708",
+          "q4_gross_profit": "5178832",
+          "delta_gross_profit": "-1635876",
+          "delta_pct": "-0.240051",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006529",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P024",
+          "q3_gross_profit": "5915464",
+          "q4_gross_profit": "4314420",
+          "delta_gross_profit": "-1601044",
+          "delta_pct": "-0.270654",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006390",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P070",
+          "q3_gross_profit": "6379070",
+          "q4_gross_profit": "4780098",
+          "delta_gross_profit": "-1598972",
+          "delta_pct": "-0.250659",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006381",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P026",
+          "q3_gross_profit": "6909775",
+          "q4_gross_profit": "5323314",
+          "delta_gross_profit": "-1586461",
+          "delta_pct": "-0.229597",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006331",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P036",
+          "q3_gross_profit": "3580426",
+          "q4_gross_profit": "2013788",
+          "delta_gross_profit": "-1566638",
+          "delta_pct": "-0.437556",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006252",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P086",
+          "q3_gross_profit": "4884140",
+          "q4_gross_profit": "3326250",
+          "delta_gross_profit": "-1557890",
+          "delta_pct": "-0.318969",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006217",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P119",
+          "q3_gross_profit": "3848128",
+          "q4_gross_profit": "2318380",
+          "delta_gross_profit": "-1529748",
+          "delta_pct": "-0.397530",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006105",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P072",
+          "q3_gross_profit": "3188796",
+          "q4_gross_profit": "1681162",
+          "delta_gross_profit": "-1507634",
+          "delta_pct": "-0.472791",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.006017",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P118",
+          "q3_gross_profit": "3370562",
+          "q4_gross_profit": "1946141",
+          "delta_gross_profit": "-1424421",
+          "delta_pct": "-0.422606",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005685",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P060",
+          "q3_gross_profit": "5538604",
+          "q4_gross_profit": "4135600",
+          "delta_gross_profit": "-1403004",
+          "delta_pct": "-0.253314",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005599",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P066",
+          "q3_gross_profit": "4067124",
+          "q4_gross_profit": "2675992",
+          "delta_gross_profit": "-1391132",
+          "delta_pct": "-0.342043",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005552",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P091",
+          "q3_gross_profit": "3689800",
+          "q4_gross_profit": "2312746",
+          "delta_gross_profit": "-1377054",
+          "delta_pct": "-0.373206",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005496",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P003",
+          "q3_gross_profit": "4125209",
+          "q4_gross_profit": "2750488",
+          "delta_gross_profit": "-1374721",
+          "delta_pct": "-0.333249",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005486",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P029",
+          "q3_gross_profit": "3262032",
+          "q4_gross_profit": "1933948",
+          "delta_gross_profit": "-1328084",
+          "delta_pct": "-0.407134",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005300",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P048",
+          "q3_gross_profit": "4373463",
+          "q4_gross_profit": "3102879",
+          "delta_gross_profit": "-1270584",
+          "delta_pct": "-0.290521",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.005071",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P099",
+          "q3_gross_profit": "3050638",
+          "q4_gross_profit": "1811032",
+          "delta_gross_profit": "-1239606",
+          "delta_pct": "-0.406343",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004947",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P109",
+          "q3_gross_profit": "3684323",
+          "q4_gross_profit": "2446741",
+          "delta_gross_profit": "-1237582",
+          "delta_pct": "-0.335905",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004939",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P088",
+          "q3_gross_profit": "5593643",
+          "q4_gross_profit": "4362928",
+          "delta_gross_profit": "-1230715",
+          "delta_pct": "-0.220020",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004912",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P062",
+          "q3_gross_profit": "6098880",
+          "q4_gross_profit": "4905009",
+          "delta_gross_profit": "-1193871",
+          "delta_pct": "-0.195752",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004765",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P027",
+          "q3_gross_profit": "3774362",
+          "q4_gross_profit": "2640914",
+          "delta_gross_profit": "-1133448",
+          "delta_pct": "-0.300302",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004524",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P039",
+          "q3_gross_profit": "4665931",
+          "q4_gross_profit": "3550652",
+          "delta_gross_profit": "-1115279",
+          "delta_pct": "-0.239026",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004451",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P092",
+          "q3_gross_profit": "3793752",
+          "q4_gross_profit": "2683552",
+          "delta_gross_profit": "-1110200",
+          "delta_pct": "-0.292639",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004431",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P100",
+          "q3_gross_profit": "3158048",
+          "q4_gross_profit": "2074508",
+          "delta_gross_profit": "-1083540",
+          "delta_pct": "-0.343104",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004324",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P064",
+          "q3_gross_profit": "3887493",
+          "q4_gross_profit": "2861140",
+          "delta_gross_profit": "-1026353",
+          "delta_pct": "-0.264014",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.004096",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P079",
+          "q3_gross_profit": "6122495",
+          "q4_gross_profit": "5153330",
+          "delta_gross_profit": "-969165",
+          "delta_pct": "-0.158296",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003868",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P108",
+          "q3_gross_profit": "2362920",
+          "q4_gross_profit": "1412272",
+          "delta_gross_profit": "-950648",
+          "delta_pct": "-0.402319",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003794",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P012",
+          "q3_gross_profit": "4192511",
+          "q4_gross_profit": "3249508",
+          "delta_gross_profit": "-943003",
+          "delta_pct": "-0.224926",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003763",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P087",
+          "q3_gross_profit": "5281996",
+          "q4_gross_profit": "4371712",
+          "delta_gross_profit": "-910284",
+          "delta_pct": "-0.172337",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003633",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P018",
+          "q3_gross_profit": "2582470",
+          "q4_gross_profit": "3492512",
+          "delta_gross_profit": "910042",
+          "delta_pct": "0.352392",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "-0.003632",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P014",
+          "q3_gross_profit": "5080253",
+          "q4_gross_profit": "4196173",
+          "delta_gross_profit": "-884080",
+          "delta_pct": "-0.174023",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003528",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P040",
+          "q3_gross_profit": "4720258",
+          "q4_gross_profit": "5580346",
+          "delta_gross_profit": "860088",
+          "delta_pct": "0.182212",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "-0.003433",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P094",
+          "q3_gross_profit": "4622142",
+          "q4_gross_profit": "3777124",
+          "delta_gross_profit": "-845018",
+          "delta_pct": "-0.182820",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003372",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P112",
+          "q3_gross_profit": "3988194",
+          "q4_gross_profit": "3208740",
+          "delta_gross_profit": "-779454",
+          "delta_pct": "-0.195440",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003111",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P102",
+          "q3_gross_profit": "3946349",
+          "q4_gross_profit": "3194532",
+          "delta_gross_profit": "-751817",
+          "delta_pct": "-0.190510",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.003000",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P010",
+          "q3_gross_profit": "2764003",
+          "q4_gross_profit": "2100020",
+          "delta_gross_profit": "-663983",
+          "delta_pct": "-0.240225",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.002650",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P090",
+          "q3_gross_profit": "2728798",
+          "q4_gross_profit": "2068640",
+          "delta_gross_profit": "-660158",
+          "delta_pct": "-0.241923",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.002635",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P074",
+          "q3_gross_profit": "4615300",
+          "q4_gross_profit": "4167668",
+          "delta_gross_profit": "-447632",
+          "delta_pct": "-0.096989",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001786",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P019",
+          "q3_gross_profit": "3460971",
+          "q4_gross_profit": "3020403",
+          "delta_gross_profit": "-440568",
+          "delta_pct": "-0.127296",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001758",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P046",
+          "q3_gross_profit": "3226102",
+          "q4_gross_profit": "2838141",
+          "delta_gross_profit": "-387961",
+          "delta_pct": "-0.120257",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001548",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P034",
+          "q3_gross_profit": "9669314",
+          "q4_gross_profit": "9285472",
+          "delta_gross_profit": "-383842",
+          "delta_pct": "-0.039697",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001532",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P075",
+          "q3_gross_profit": "3649753",
+          "q4_gross_profit": "3322700",
+          "delta_gross_profit": "-327053",
+          "delta_pct": "-0.089610",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001305",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P055",
+          "q3_gross_profit": "2945256",
+          "q4_gross_profit": "2622410",
+          "delta_gross_profit": "-322846",
+          "delta_pct": "-0.109616",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.001288",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P005",
+          "q3_gross_profit": "4232601",
+          "q4_gross_profit": "3988037",
+          "delta_gross_profit": "-244564",
+          "delta_pct": "-0.057781",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000976",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P023",
+          "q3_gross_profit": "4531612",
+          "q4_gross_profit": "4318498",
+          "delta_gross_profit": "-213114",
+          "delta_pct": "-0.047028",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000851",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P011",
+          "q3_gross_profit": "3522644",
+          "q4_gross_profit": "3313020",
+          "delta_gross_profit": "-209624",
+          "delta_pct": "-0.059508",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000837",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P067",
+          "q3_gross_profit": "4690092",
+          "q4_gross_profit": "4498562",
+          "delta_gross_profit": "-191530",
+          "delta_pct": "-0.040837",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000764",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P042",
+          "q3_gross_profit": "5984872",
+          "q4_gross_profit": "5822148",
+          "delta_gross_profit": "-162724",
+          "delta_pct": "-0.027189",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000649",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P022",
+          "q3_gross_profit": "3343630",
+          "q4_gross_profit": "3489224",
+          "delta_gross_profit": "145594",
+          "delta_pct": "0.043544",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "-0.000581",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P076",
+          "q3_gross_profit": "3965542",
+          "q4_gross_profit": "4024416",
+          "delta_gross_profit": "58874",
+          "delta_pct": "0.014846",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "-0.000235",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P080",
+          "q3_gross_profit": "6351076",
+          "q4_gross_profit": "6297609",
+          "delta_gross_profit": "-53467",
+          "delta_pct": "-0.008419",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.000213",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "P106",
+          "q3_gross_profit": "6289697",
+          "q4_gross_profit": "6333796",
+          "delta_gross_profit": "44099",
+          "delta_pct": "0.007011",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "-0.000176",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "region": {
+      "dimension": "region",
+      "available": true,
+      "group_count": 3,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "NAM",
+          "q3_gross_profit": "215407793",
+          "q4_gross_profit": "98330591",
+          "delta_gross_profit": "-117077202",
+          "delta_pct": "-0.543514",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.467248",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "BAC",
+          "q3_gross_profit": "215053388",
+          "q4_gross_profit": "145748746",
+          "delta_gross_profit": "-69304642",
+          "delta_pct": "-0.322267",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.276591",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "TRUNG",
+          "q3_gross_profit": "210438585",
+          "q4_gross_profit": "146252791",
+          "delta_gross_profit": "-64185794",
+          "delta_pct": "-0.305010",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.256162",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "channel": {
+      "dimension": "channel",
+      "available": true,
+      "group_count": 3,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "PHONE",
+          "q3_gross_profit": "218577499",
+          "q4_gross_profit": "29470340",
+          "delta_gross_profit": "-189107159",
+          "delta_pct": "-0.865172",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.754715",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "STORE",
+          "q3_gross_profit": "213491618",
+          "q4_gross_profit": "181943754",
+          "delta_gross_profit": "-31547864",
+          "delta_pct": "-0.147771",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.125906",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "APP",
+          "q3_gross_profit": "208830649",
+          "q4_gross_profit": "178918034",
+          "delta_gross_profit": "-29912615",
+          "delta_pct": "-0.143239",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.119379",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "segment": {
+      "dimension": "segment",
+      "available": true,
+      "group_count": 3,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "NEW",
+          "q3_gross_profit": "215461628",
+          "q4_gross_profit": "125266854",
+          "delta_gross_profit": "-90194774",
+          "delta_pct": "-0.418612",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.359962",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "REGULAR",
+          "q3_gross_profit": "216221242",
+          "q4_gross_profit": "129350809",
+          "delta_gross_profit": "-86870433",
+          "delta_pct": "-0.401766",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.346695",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "PRIORITY",
+          "q3_gross_profit": "209216896",
+          "q4_gross_profit": "135714465",
+          "delta_gross_profit": "-73502431",
+          "delta_pct": "-0.351322",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.293344",
+          "contribution_na_reason": ""
+        }
+      ]
+    },
+    "expiry_group": {
+      "dimension": "expiry_group",
+      "available": true,
+      "group_count": 2,
+      "sum_group_deltas": "-250567638",
+      "total_delta_gp": "-250567638",
+      "reconciliation_diff": "0",
+      "reconciled": true,
+      "groups": [
+        {
+          "group": "STANDARD_GT_3",
+          "q3_gross_profit": "595015706",
+          "q4_gross_profit": "396982879",
+          "delta_gross_profit": "-198032827",
+          "delta_pct": "-0.332819",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.790337",
+          "contribution_na_reason": ""
+        },
+        {
+          "group": "NEAR_EXPIRY_LE_3",
+          "q3_gross_profit": "45884060",
+          "q4_gross_profit": "-6650751",
+          "delta_gross_profit": "-52534811",
+          "delta_pct": "-1.144947",
+          "delta_pct_na_reason": "",
+          "contribution_share_of_total_delta": "0.209663",
+          "contribution_na_reason": ""
+        }
+      ]
+    }
+  },
+  "data_limitations": [
+    "Không có dữ liệu tồn kho (inventory), đơn nhập hàng (purchasing) hoặc nhật ký hủy hàng (spoilage/waste) -> không đủ dữ liệu để kết luận tỷ lệ hủy hàng hay vòng quay kho.",
+    "event_score là điểm phản hồi giả lập, không dùng để đánh giá chất lượng nhân viên.",
+    "promo_index trong context.csv chỉ là biến bối cảnh (0-10), không phải discount_rate."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "data_dir": "..",
+  "dictionary_filename": "DATA_DICTIONARY (1).md",
+  "manifest_filename": "manifest.json",
+  "schema_mapping_filename": "schema_mapping.json",
+  "raw_transaction_files": [
+    "source_A.csv",
+    "source_B.csv"
+  ],
+  "replay_batch_file": "replay_batch.csv",
+  "reference_files": {
+    "units": "units.csv",
+    "items": "items.csv",
+    "parties": "parties.csv",
+    "events": "events.csv",
+    "targets": "targets.csv",
+    "context": "context.csv"
+  },
+  "output_dirs": {
+    "processed": "data/processed",
+    "reports": "reports",
+    "charts": "reports/charts",
+    "logs": "logs"
+  },
+  "analysis_params": {
+    "historical_year": 2025,
+    "historical_start_date": "2025-01-01",
+    "historical_end_date": "2025-12-31",
+    "near_expiry_days_threshold": 3,
+    "std_ddof": 1,
+    "q3_months": ["2025-07", "2025-08", "2025-09"],
+    "q4_months": ["2025-10", "2025-11", "2025-12"]
+  }
+}

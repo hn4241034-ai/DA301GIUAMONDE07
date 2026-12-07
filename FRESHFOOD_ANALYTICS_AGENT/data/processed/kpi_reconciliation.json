@@ -1,0 +1,17 @@
+{
+  "run_id": "RUN-20261205-135313-74D456",
+  "generated_at": "2026-12-05T13:53:18.044703+00:00",
+  "validation_status": "VALIDATED",
+  "pre_join_tx_count": 45120,
+  "post_join_tx_count_in_targets": 45120,
+  "unmatched_sales_tx_count": 0,
+  "pre_join_total_revenue": "11885129350",
+  "post_join_total_revenue_in_targets": "11885129350",
+  "unmatched_sales_revenue": "0",
+  "total_revenue_target_sum": "12271337479",
+  "target_store_month_cells": 360,
+  "zero_sales_target_cells": 0,
+  "sales_without_target_cells": 0,
+  "zero_denominator_cases_count": 0,
+  "reconciliation_passed": true
+}

@@ -1,0 +1,388 @@
+{
+  "run_id": "RUN-20261204-084731-BE360C",
+  "generated_at": "2026-12-04T08:47:35.167766+00:00",
+  "integrity_status": "VERIFIED",
+  "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+  "data_dir": "C:\\Users\\cong chua sofia\\Downloads\\DE07",
+  "manifest_verification": {
+    "status": "VERIFIED",
+    "data_dir": "C:\\Users\\cong chua sofia\\Downloads\\DE07",
+    "manifest_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\manifest.json",
+    "schema_mapping_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\schema_mapping.json",
+    "dictionary_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\DATA_DICTIONARY (1).md",
+    "files": [
+      {
+        "file": "context.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\context.csv",
+        "expected_bytes": 6916,
+        "actual_bytes": 6916,
+        "bytes_match": true,
+        "expected_rows": 360,
+        "actual_rows": 360,
+        "rows_match": true,
+        "expected_sha256": "223dfcac9cf9d39ac5dc2951da45a6d77b1f4e15075f6802663dfe47602cdebc",
+        "actual_sha256": "223dfcac9cf9d39ac5dc2951da45a6d77b1f4e15075f6802663dfe47602cdebc",
+        "sha256_match": true,
+        "columns": [
+          "month",
+          "store_id",
+          "promo_index",
+          "operating_days"
+        ]
+      },
+      {
+        "file": "events.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\events.csv",
+        "expected_bytes": 3841762,
+        "actual_bytes": 3841762,
+        "bytes_match": true,
+        "expected_rows": 72485,
+        "actual_rows": 72485,
+        "rows_match": true,
+        "expected_sha256": "f87c198d21d807618e67833adb3f0c84e9ca0f26d30fae6765f13b50f093a9e2",
+        "actual_sha256": "f87c198d21d807618e67833adb3f0c84e9ca0f26d30fae6765f13b50f093a9e2",
+        "sha256_match": true,
+        "columns": [
+          "event_id",
+          "record_id",
+          "event_type",
+          "event_date",
+          "event_score"
+        ]
+      },
+      {
+        "file": "items.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\items.csv",
+        "expected_bytes": 4927,
+        "actual_bytes": 4927,
+        "bytes_match": true,
+        "expected_rows": 120,
+        "actual_rows": 120,
+        "rows_match": true,
+        "expected_sha256": "22859b1d95d1bba3581becd9706fc887b5c421f931523207122c38d9976e4100",
+        "actual_sha256": "22859b1d95d1bba3581becd9706fc887b5c421f931523207122c38d9976e4100",
+        "sha256_match": true,
+        "columns": [
+          "product_id",
+          "item_name",
+          "category",
+          "standard_price",
+          "sla_days"
+        ]
+      },
+      {
+        "file": "parties.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\parties.csv",
+        "expected_bytes": 90024,
+        "actual_bytes": 90024,
+        "bytes_match": true,
+        "expected_rows": 6000,
+        "actual_rows": 6000,
+        "rows_match": true,
+        "expected_sha256": "f83eee1e2e4cc9901c4129f7cfe4b24074e810499eee2e1e44cfd3d898db709d",
+        "actual_sha256": "f83eee1e2e4cc9901c4129f7cfe4b24074e810499eee2e1e44cfd3d898db709d",
+        "sha256_match": true,
+        "columns": [
+          "customer_id",
+          "segment"
+        ]
+      },
+      {
+        "file": "source_A.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\source_A.csv",
+        "expected_bytes": 1855780,
+        "actual_bytes": 1855780,
+        "bytes_match": true,
+        "expected_rows": 24000,
+        "actual_rows": 24000,
+        "rows_match": true,
+        "expected_sha256": "41cbfa7b91b76c3c88d9da3681815db070fec268d83023becf8989938d18cbb5",
+        "actual_sha256": "41cbfa7b91b76c3c88d9da3681815db070fec268d83023becf8989938d18cbb5",
+        "sha256_match": true,
+        "columns": [
+          "record_id",
+          "record_date",
+          "store_id",
+          "product_id",
+          "customer_id",
+          "channel",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "discount_rate",
+          "status",
+          "shelf_days_remaining"
+        ]
+      },
+      {
+        "file": "source_B.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\source_B.csv",
+        "expected_bytes": 1884209,
+        "actual_bytes": 1884209,
+        "bytes_match": true,
+        "expected_rows": 24480,
+        "actual_rows": 24480,
+        "rows_match": true,
+        "expected_sha256": "cbafeb80ec7495097700a26429140326cf109484e9fc07ae44c5e174b12e3149",
+        "actual_sha256": "cbafeb80ec7495097700a26429140326cf109484e9fc07ae44c5e174b12e3149",
+        "sha256_match": true,
+        "columns": [
+          "src_record_id",
+          "src_record_date",
+          "src_store_id",
+          "src_product_id",
+          "src_customer_id",
+          "src_channel",
+          "src_quantity",
+          "src_unit_price",
+          "src_unit_cost",
+          "src_discount_rate",
+          "src_status",
+          "src_shelf_days_remaining"
+        ]
+      },
+      {
+        "file": "targets.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\targets.csv",
+        "expected_bytes": 8314,
+        "actual_bytes": 8314,
+        "bytes_match": true,
+        "expected_rows": 360,
+        "actual_rows": 360,
+        "rows_match": true,
+        "expected_sha256": "7f9827409b62c390fe2e04c946afc0b5308fe104f9a11adcb5a23dd46b143305",
+        "actual_sha256": "7f9827409b62c390fe2e04c946afc0b5308fe104f9a11adcb5a23dd46b143305",
+        "sha256_match": true,
+        "columns": [
+          "month",
+          "store_id",
+          "revenue_target"
+        ]
+      },
+      {
+        "file": "units.csv",
+        "path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\units.csv",
+        "expected_bytes": 800,
+        "actual_bytes": 800,
+        "bytes_match": true,
+        "expected_rows": 30,
+        "actual_rows": 30,
+        "rows_match": true,
+        "expected_sha256": "3f2cb63388ff02a49d09e2ad428bc7be92f68f2276449446b0d5192c5a076cdd",
+        "actual_sha256": "3f2cb63388ff02a49d09e2ad428bc7be92f68f2276449446b0d5192c5a076cdd",
+        "sha256_match": true,
+        "columns": [
+          "store_id",
+          "unit_name",
+          "region"
+        ]
+      }
+    ],
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652"
+  },
+  "schema_validation": {
+    "source_A.csv": {
+      "actual_columns": [
+        "record_id",
+        "record_date",
+        "store_id",
+        "product_id",
+        "customer_id",
+        "channel",
+        "quantity",
+        "unit_price",
+        "unit_cost",
+        "discount_rate",
+        "status",
+        "shelf_days_remaining"
+      ],
+      "mapped_canonical_columns": [
+        "channel",
+        "customer_id",
+        "discount_rate",
+        "product_id",
+        "quantity",
+        "record_date",
+        "record_id",
+        "shelf_days_remaining",
+        "status",
+        "store_id",
+        "unit_cost",
+        "unit_price"
+      ],
+      "valid": true
+    },
+    "source_B.csv": {
+      "actual_columns": [
+        "src_record_id",
+        "src_record_date",
+        "src_store_id",
+        "src_product_id",
+        "src_customer_id",
+        "src_channel",
+        "src_quantity",
+        "src_unit_price",
+        "src_unit_cost",
+        "src_discount_rate",
+        "src_status",
+        "src_shelf_days_remaining"
+      ],
+      "mapped_canonical_columns": [
+        "channel",
+        "customer_id",
+        "discount_rate",
+        "product_id",
+        "quantity",
+        "record_date",
+        "record_id",
+        "shelf_days_remaining",
+        "status",
+        "store_id",
+        "unit_cost",
+        "unit_price"
+      ],
+      "valid": true
+    }
+  },
+  "historical_2025_summary": {
+    "total_raw_rows": 48480,
+    "distinct_non_empty_record_ids": 48000,
+    "empty_record_id_rows": 0,
+    "exact_duplicate_groups": 480,
+    "exact_duplicate_extra_rows": 480,
+    "conflicting_duplicate_groups": 0,
+    "raw_rows_with_validation_errors": 2880,
+    "raw_rows_with_multiple_errors": 0,
+    "error_code_counts": {
+      "INVALID_PRODUCT_FK": 480,
+      "INVALID_UNIT_PRICE": 480,
+      "OUT_OF_RANGE_DISCOUNT_RATE": 480,
+      "NON_POSITIVE_QUANTITY": 480,
+      "INVALID_RECORD_DATE": 480,
+      "MISSING_STORE_ID": 480
+    }
+  },
+  "per_file_profile": {
+    "source_A.csv": {
+      "row_count": 24000,
+      "columns": [
+        "record_id",
+        "record_date",
+        "store_id",
+        "product_id",
+        "customer_id",
+        "channel",
+        "quantity",
+        "unit_price",
+        "unit_cost",
+        "discount_rate",
+        "status",
+        "shelf_days_remaining"
+      ],
+      "missing_by_canonical_column": {},
+      "normalization_needed": {
+        "store_id_normalized": 480,
+        "comma_unit_price": 480
+      },
+      "rows_with_validation_errors": 1440,
+      "rows_with_multiple_errors": 0,
+      "error_code_counts": {
+        "INVALID_PRODUCT_FK": 480,
+        "INVALID_UNIT_PRICE": 480,
+        "OUT_OF_RANGE_DISCOUNT_RATE": 480
+      }
+    },
+    "source_B.csv": {
+      "row_count": 24480,
+      "columns": [
+        "src_record_id",
+        "src_record_date",
+        "src_store_id",
+        "src_product_id",
+        "src_customer_id",
+        "src_channel",
+        "src_quantity",
+        "src_unit_price",
+        "src_unit_cost",
+        "src_discount_rate",
+        "src_status",
+        "src_shelf_days_remaining"
+      ],
+      "missing_by_canonical_column": {
+        "store_id": 480
+      },
+      "normalization_needed": {
+        "ddmmyyyy_date": 480,
+        "status_normalized": 480
+      },
+      "rows_with_validation_errors": 1440,
+      "rows_with_multiple_errors": 0,
+      "error_code_counts": {
+        "NON_POSITIVE_QUANTITY": 480,
+        "INVALID_RECORD_DATE": 480,
+        "MISSING_STORE_ID": 480
+      }
+    }
+  },
+  "reference_tables_summary": {
+    "units.csv": {
+      "row_count": 30,
+      "columns": [
+        "store_id",
+        "unit_name",
+        "region"
+      ],
+      "unique_pk_verified": true
+    },
+    "items.csv": {
+      "row_count": 120,
+      "columns": [
+        "product_id",
+        "item_name",
+        "category",
+        "standard_price",
+        "sla_days"
+      ],
+      "unique_pk_verified": true
+    },
+    "parties.csv": {
+      "row_count": 6000,
+      "columns": [
+        "customer_id",
+        "segment"
+      ],
+      "unique_pk_verified": true
+    },
+    "events.csv": {
+      "row_count": 72485,
+      "columns": [
+        "event_id",
+        "record_id",
+        "event_type",
+        "event_date",
+        "event_score"
+      ],
+      "unique_pk_verified": true
+    },
+    "targets.csv": {
+      "row_count": 360,
+      "columns": [
+        "month",
+        "store_id",
+        "revenue_target"
+      ],
+      "unique_pk_verified": true
+    },
+    "context.csv": {
+      "row_count": 360,
+      "columns": [
+        "month",
+        "store_id",
+        "promo_index",
+        "operating_days"
+      ],
+      "unique_pk_verified": true
+    }
+  },
+  "replay_batch_note": "'replay_batch.csv' is strictly excluded from 2025 historical profiling and analytics."
+}

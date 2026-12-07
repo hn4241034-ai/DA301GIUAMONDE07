@@ -1,0 +1,23 @@
+{
+  "run_id": "RUN-20261205-133345-39EC54",
+  "generated_at": "2026-12-05T13:33:46.413029+00:00",
+  "validation_status": "VALIDATED",
+  "source_clean_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\data\\processed\\clean.csv",
+  "pre_join_rows": 45120,
+  "post_join_rows": 45120,
+  "fanout_check_passed": true,
+  "quarantine_records_resurrected": 0,
+  "duplicate_record_ids_in_integrated": 0,
+  "non_2025_or_replay_rows_in_integrated": 0,
+  "unmapped_units": 0,
+  "unmapped_items": 0,
+  "unmapped_parties": 0,
+  "missing_values_by_column": {
+    "event_score_mean": 11065
+  },
+  "events_raw_rows_loaded": 72485,
+  "records_with_events": 34055,
+  "records_without_events": 11065,
+  "event_score_mean_na_for_zero_events_verified": true,
+  "output_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\data\\processed\\integrated.parquet"
+}

@@ -1,0 +1,77 @@
+2026-12-04T15:47:31+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261204-084731-BE360C | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-04T15:47:31+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-04T15:47:32+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=614
+2026-12-04T15:47:32+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | Archived 1 existing processed artifact(s) to C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\data\processed\history\backup_before_RUN-20261204-084731-BE360C
+2026-12-04T15:47:32+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_PROFILING
+2026-12-04T15:47:35+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_PROFILING | status=COMPLETED | duration_ms=2854
+2026-12-04T15:47:35+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261204-084731-BE360C | checkpoint=CP1 | status=PENDING
+2026-12-04T15:52:41+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261204-085241-25DA7A | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-04T15:52:41+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-04T15:52:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=2748
+2026-12-04T15:52:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_CLEANING_AND_VALIDATION
+2026-12-04T15:52:49+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_CLEANING_AND_VALIDATION | status=COMPLETED | duration_ms=5016
+2026-12-04T15:52:49+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261204-085241-25DA7A | checkpoint=CP2 | status=PENDING
+2026-12-05T20:33:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-133345-39EC54 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T20:33:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T20:33:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=429
+2026-12-05T20:33:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INTEGRATION
+2026-12-05T20:33:46+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INTEGRATION | status=COMPLETED | duration_ms=953
+2026-12-05T20:33:46+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=EDA
+2026-12-05T20:33:48+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=EDA | status=COMPLETED | duration_ms=1704
+2026-12-05T20:33:48+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-133345-39EC54 | checkpoint=CP3 | status=PENDING
+2026-12-05T20:53:13+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-135313-74D456 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T20:53:13+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T20:53:14+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=1170
+2026-12-05T20:53:14+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=KPI_ENGINE
+2026-12-05T20:53:18+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=KPI_ENGINE | status=COMPLETED | duration_ms=3258
+2026-12-05T20:53:18+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DIAGNOSTIC_ANALYSIS
+2026-12-05T20:53:20+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DIAGNOSTIC_ANALYSIS | status=COMPLETED | duration_ms=2380
+2026-12-05T20:53:20+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-135313-74D456 | checkpoint=CP4 | status=PENDING
+2026-12-05T21:05:28+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-140528-BE00A9 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:05:28+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:05:29+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=1166
+2026-12-05T21:05:29+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=REPORT_DRAFT
+2026-12-05T21:05:32+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=REPORT_DRAFT | status=COMPLETED | duration_ms=3006
+2026-12-05T21:05:32+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-140528-BE00A9 | checkpoint=CP5 | status=PENDING
+2026-12-05T21:19:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-141944-320F43 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:19:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:19:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-141944-59BE65 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:19:44+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:19:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=752
+2026-12-05T21:19:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=REPORT_DRAFT
+2026-12-05T21:19:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-141945-9379F9 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:19:45+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:19:46+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=1671
+2026-12-05T21:19:46+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=REPORT_DRAFT
+2026-12-05T21:19:47+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=1516
+2026-12-05T21:19:47+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=REPORT_DRAFT
+2026-12-05T21:19:50+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=REPORT_DRAFT | status=COMPLETED | duration_ms=5598
+2026-12-05T21:19:50+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-141944-320F43 | checkpoint=CP5 | status=PENDING
+2026-12-05T21:19:51+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=REPORT_DRAFT | status=COMPLETED | duration_ms=4617
+2026-12-05T21:19:51+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-141944-59BE65 | checkpoint=CP5 | status=PENDING
+2026-12-05T21:19:51+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=REPORT_DRAFT | status=COMPLETED | duration_ms=4396
+2026-12-05T21:19:51+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_PAUSED | run_id=RUN-20261205-141945-9379F9 | checkpoint=CP5 | status=PENDING
+2026-12-05T21:47:56+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-144756-428A90 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:47:56+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:47:57+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=710
+2026-12-05T21:47:57+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=OFFICIAL_REPORT
+2026-12-05T21:47:58+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=OFFICIAL_REPORT | status=COMPLETED | duration_ms=1723
+2026-12-05T21:47:58+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_RELEASED | run_id=RUN-20261205-144756-428A90
+2026-12-05T21:48:03+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-144803-9E6439 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T21:48:03+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T21:48:04+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=750
+2026-12-05T21:48:04+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=OFFICIAL_REPORT
+2026-12-05T21:48:05+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=OFFICIAL_REPORT | status=COMPLETED | duration_ms=1814
+2026-12-05T21:48:05+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_RELEASED | run_id=RUN-20261205-144803-9E6439
+2026-12-05T22:09:12+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-150912-D76394 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-05T22:09:12+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-05T22:09:12+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=808
+2026-12-05T22:09:12+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=OFFICIAL_REPORT
+2026-12-05T22:09:14+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=OFFICIAL_REPORT | status=COMPLETED | duration_ms=1872
+2026-12-05T22:09:14+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_RELEASED | run_id=RUN-20261205-150912-D76394
+2026-12-06T00:05:52+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_START | run_id=RUN-20261205-170552-215C60 | data_dir=C:\Users\cong chua sofia\Downloads\DE07
+2026-12-06T00:05:52+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=DATA_INGESTION
+2026-12-06T00:05:53+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=DATA_INGESTION | status=COMPLETED | duration_ms=911
+2026-12-06T00:05:53+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_START | stage=OFFICIAL_REPORT
+2026-12-06T00:05:55+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | STAGE_END | stage=OFFICIAL_REPORT | status=COMPLETED | duration_ms=2258
+2026-12-06T00:05:55+0700 | INFO | freshfood.pipeline.C:\Users\cong chua sofia\Downloads\DE07\FRESHFOOD_ANALYTICS_AGENT\logs | PIPELINE_RELEASED | run_id=RUN-20261205-170552-215C60

@@ -1,0 +1,7 @@
+var_x,var_y,valid_pair_count_N,pearson_r,na_reason
+shelf_days_remaining,discount_rate_num,39834,-0.599985,
+shelf_days_remaining,tx_gross_margin,39834,0.56559,
+shelf_days_remaining,event_score_mean,30075,0.005275,
+discount_rate_num,tx_gross_margin,39834,-0.94521,
+discount_rate_num,quantity,39834,-0.001276,
+event_score_mean,tx_gross_margin,30075,0.007688,

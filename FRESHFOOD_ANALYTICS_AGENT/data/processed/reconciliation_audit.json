@@ -1,0 +1,37 @@
+{
+  "run_id": "RUN-20261204-085241-25DA7A",
+  "generated_at": "2026-12-04T08:52:46.870951+00:00",
+  "validation_status": "VALIDATED",
+  "raw_rows": 48480,
+  "unique_record_ids": 48000,
+  "clean_rows": 45120,
+  "quarantine_rows": 2880,
+  "duplicate_rows": 480,
+  "multi_error_quarantine_rows": 0,
+  "conflicting_duplicate_groups": 0,
+  "duplicate_error_overlap": {
+    "duplicate_groups_total": 480,
+    "duplicate_groups_with_valid_canonical": 480,
+    "duplicate_groups_with_invalid_canonical": 0,
+    "duplicate_extra_rows_that_also_had_errors": 0,
+    "raw_rows_with_errors_before_dedup": 2880,
+    "error_accounting_matches": true
+  },
+  "outlier_flagged_rows_preserved": 87,
+  "clean_status_distribution": {
+    "COMPLETED": 39834,
+    "CANCELLED": 3042,
+    "RETURNED": 2244
+  },
+  "quarantine_error_occurrences_by_code": {
+    "INVALID_PRODUCT_FK": 480,
+    "NON_POSITIVE_QUANTITY": 480,
+    "INVALID_UNIT_PRICE": 480,
+    "INVALID_RECORD_DATE": 480,
+    "OUT_OF_RANGE_DISCOUNT_RATE": 480,
+    "MISSING_STORE_ID": 480
+  },
+  "reconciliation_formula": "raw_rows == clean_rows + quarantine_rows + duplicate_rows",
+  "reconciliation_passed": true,
+  "partition_disjoint_passed": true
+}

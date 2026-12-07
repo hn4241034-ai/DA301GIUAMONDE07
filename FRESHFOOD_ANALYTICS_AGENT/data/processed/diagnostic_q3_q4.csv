@@ -1,0 +1,9 @@
+metric,q3_2025,q4_2025,delta_abs,delta_pct,na_reason,unit
+clean_tx_count,11429,11326,-103,-0.009012,,transactions
+completed_tx_count,10167,9767,-400,-0.039343,,transactions
+total_revenue,3080606126,2642238330,-438367796,-0.142299,,VND
+total_cogs,2439706360,2251906202,-187800158,-0.076977,,VND
+total_gross_profit,640899766,390332128,-250567638,-0.390962,,VND
+gross_margin_total,0.208043,0.147728,-0.060316,NA,RATIO_DIFF_REPORTED_IN_DELTA_ABS,ratio
+avg_completed_tx_value,303000.50,270527.11,-32473.39,-0.107173,,VND/transaction
+near_expiry_sales_ratio,0.258778,0.263029,0.004250,NA,RATIO_DIFF_REPORTED_IN_DELTA_ABS,ratio

@@ -1,0 +1,414 @@
+{
+  "run_id": "RUN-20261205-133345-39EC54",
+  "generated_at": "2026-12-05T13:33:48.112305+00:00",
+  "validation_status": "VALIDATED",
+  "source_artifact": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\data\\processed\\integrated.parquet",
+  "std_ddof_convention": 1,
+  "clean_rows_total": 45120,
+  "completed_rows_total": 39834,
+  "zero_revenue_completed_tx_count": 0,
+  "gross_margin_comparison": {
+    "aggregate_gross_margin_SUM_g_div_SUM_r": 0.194958,
+    "aggregate_gm_na_reason": "",
+    "mean_per_transaction_tx_gross_margin": 0.181821,
+    "note": "tx_gross_margin (g/r từng giao dịch) chỉ dùng cho EDA/tương quan; biên lợi nhuận kinh doanh chuẩn là SUM(g)/SUM(r)."
+  },
+  "descriptive_stats_completed": {
+    "quantity": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 3.075363,
+      "std": 4.047256,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 150.0
+    },
+    "unit_price_num": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 111203.266054,
+      "std": 30425.500801,
+      "min": 61800.0,
+      "q25": 84000.0,
+      "median": 111800.0,
+      "q75": 135200.0,
+      "max": 166500.0
+    },
+    "unit_cost_num": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 78220.924938,
+      "std": 21239.475137,
+      "min": 45500.0,
+      "q25": 61880.0,
+      "median": 78260.0,
+      "q75": 94640.0,
+      "max": 117364.0
+    },
+    "discount_rate_num": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 0.126197,
+      "std": 0.100118,
+      "min": 0.0,
+      "q25": 0.05,
+      "median": 0.1,
+      "q75": 0.19,
+      "max": 0.47
+    },
+    "shelf_days_remaining": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 7.017673,
+      "std": 4.305687,
+      "min": 0.0,
+      "q25": 3.0,
+      "median": 7.0,
+      "q75": 11.0,
+      "max": 14.0
+    },
+    "revenue_num": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 298366.454536,
+      "std": 397216.792438,
+      "min": 34450.0,
+      "q25": 142936.0,
+      "median": 258084.0,
+      "q75": 393432.0,
+      "max": 19266000.0
+    },
+    "gross_profit_num": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 58168.918462,
+      "std": 91711.219511,
+      "min": -1688902.0,
+      "q25": 19265.0,
+      "median": 44205.0,
+      "q75": 84320.0,
+      "max": 5070000.0
+    },
+    "tx_gross_margin": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 0.181821,
+      "std": 0.112281,
+      "min": -0.47017,
+      "q25": 0.129412,
+      "median": 0.221053,
+      "q75": 0.263158,
+      "max": 0.333521
+    },
+    "event_count": {
+      "count": 39834,
+      "missing_count": 0,
+      "ddof": 1,
+      "mean": 1.510719,
+      "std": 1.115434,
+      "min": 0.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 3.0
+    },
+    "event_score_mean": {
+      "count": 30075,
+      "missing_count": 9759,
+      "ddof": 1,
+      "mean": 2.997196,
+      "std": 1.111707,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0
+    }
+  },
+  "missing_values_summary": {
+    "record_id": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "record_date": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "store_id": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "product_id": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "customer_id": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "channel": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "quantity": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "unit_price": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "unit_cost": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "discount_rate": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "status": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "shelf_days_remaining": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "source_file": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "source_record_index": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "source_line_start": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "processing_timestamp": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "processing_run_id": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "is_outlier_flagged": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "outlier_reason": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "unit_name": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "region": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "item_name": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "category": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "standard_price": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "sla_days": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "segment": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "event_count": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "event_score_mean": {
+      "missing_count": 11065,
+      "missing_rate": 0.245235
+    },
+    "month": {
+      "missing_count": 0,
+      "missing_rate": 0.0
+    },
+    "tx_gross_margin": {
+      "missing_count": 5286,
+      "missing_rate": 0.117154
+    }
+  },
+  "distributions": {
+    "status": {
+      "COMPLETED": 39834,
+      "CANCELLED": 3042,
+      "RETURNED": 2244
+    },
+    "category": {
+      "MEAT": 10107,
+      "VEGETABLE": 9987,
+      "DAIRY": 9985,
+      "FRUIT": 9755
+    },
+    "channel": {
+      "STORE": 13488,
+      "APP": 13249,
+      "PHONE": 13097
+    },
+    "region": {
+      "BAC": 13341,
+      "TRUNG": 13280,
+      "NAM": 13213
+    },
+    "segment": {
+      "PRIORITY": 13501,
+      "NEW": 13197,
+      "REGULAR": 13136
+    },
+    "monthly_completed_tx": {
+      "2025-01": 3384,
+      "2025-02": 3165,
+      "2025-03": 3367,
+      "2025-04": 3296,
+      "2025-05": 3423,
+      "2025-06": 3265,
+      "2025-07": 3482,
+      "2025-08": 3387,
+      "2025-09": 3298,
+      "2025-10": 3285,
+      "2025-11": 3261,
+      "2025-12": 3221
+    },
+    "top_5_stores_by_completed_tx": {
+      "U003": 1401,
+      "U026": 1387,
+      "U021": 1384,
+      "U004": 1372,
+      "U030": 1365
+    }
+  },
+  "correlations": [
+    {
+      "var_x": "shelf_days_remaining",
+      "var_y": "discount_rate_num",
+      "valid_pair_count_N": 39834,
+      "pearson_r": -0.599985,
+      "na_reason": ""
+    },
+    {
+      "var_x": "shelf_days_remaining",
+      "var_y": "tx_gross_margin",
+      "valid_pair_count_N": 39834,
+      "pearson_r": 0.56559,
+      "na_reason": ""
+    },
+    {
+      "var_x": "shelf_days_remaining",
+      "var_y": "event_score_mean",
+      "valid_pair_count_N": 30075,
+      "pearson_r": 0.005275,
+      "na_reason": ""
+    },
+    {
+      "var_x": "discount_rate_num",
+      "var_y": "tx_gross_margin",
+      "valid_pair_count_N": 39834,
+      "pearson_r": -0.94521,
+      "na_reason": ""
+    },
+    {
+      "var_x": "discount_rate_num",
+      "var_y": "quantity",
+      "valid_pair_count_N": 39834,
+      "pearson_r": -0.001276,
+      "na_reason": ""
+    },
+    {
+      "var_x": "event_score_mean",
+      "var_y": "tx_gross_margin",
+      "valid_pair_count_N": 30075,
+      "pearson_r": 0.007688,
+      "na_reason": ""
+    }
+  ],
+  "outlier_investigation": {
+    "total_flagged_clean_rows": 87,
+    "flagged_completed_rows": 74,
+    "outliers_deleted": 0,
+    "flagged_completed_by_category": {
+      "DAIRY": 13,
+      "FRUIT": 28,
+      "MEAT": 16,
+      "VEGETABLE": 17
+    }
+  },
+  "near_expiry_analysis": {
+    "threshold_days_inclusive": 3,
+    "completed_total_rows": 39834,
+    "shelf_days_missing_count": 0,
+    "shelf_days_missing_rate": 0.0,
+    "valid_denominator_count": 39834,
+    "near_expiry_completed_count": 10410,
+    "near_expiry_ratio": 0.261335,
+    "near_expiry_na_reason": "",
+    "near_expiry_mean_discount": 0.259177,
+    "standard_mean_discount": 0.079149
+  },
+  "charts_generated": [
+    {
+      "file": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\reports\\charts\\hist_shelf_days_remaining.png",
+      "filename": "hist_shelf_days_remaining.png",
+      "chart_type": "Histogram",
+      "title": "Phân phối số ngày còn hạn sử dụng (shelf_days_remaining)",
+      "unit": "Trục X: ngày | Trục Y: giao dịch",
+      "scope": "39,834 giao dịch COMPLETED (2025-01..2025-12)",
+      "interpretation": "Trung vị số ngày còn hạn là 7.0 ngày; nhóm cận hạn (<= 3 ngày) chiếm 10,410 giao dịch (26.13%)."
+    },
+    {
+      "file": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\reports\\charts\\box_quantity_by_category.png",
+      "filename": "box_quantity_by_category.png",
+      "chart_type": "Boxplot",
+      "title": "Phân phối số lượng bán (quantity) và ngoại lai theo nhóm hàng",
+      "unit": "Trục X: nhóm hàng | Trục Y: đơn vị sản phẩm/giao dịch",
+      "scope": "39,834 giao dịch COMPLETED trên 4 nhóm hàng (2025-01..2025-12)",
+      "interpretation": "Số lượng lớn nhất đạt 150 đơn vị; có 74 giao dịch COMPLETED được gắn cờ ngoại lai và giữ nguyên 100% (không xóa)."
+    },
+    {
+      "file": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\reports\\charts\\line_monthly_revenue_gp.png",
+      "filename": "line_monthly_revenue_gp.png",
+      "chart_type": "Line Chart",
+      "title": "Xu hướng Doanh thu & Lợi nhuận gộp theo tháng năm 2025",
+      "unit": "Trục X: tháng (YYYY-MM) | Trục Y: triệu VND",
+      "scope": "12 tháng (2025-01..2025-12), 39,834 giao dịch COMPLETED",
+      "interpretation": "Doanh thu cao nhất vào tháng 2025-05 (1,080.74 triệu VND) và thấp nhất vào tháng 2025-12 (859.63 triệu VND)."
+    },
+    {
+      "file": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\reports\\charts\\scatter_discount_vs_tx_margin.png",
+      "filename": "scatter_discount_vs_tx_margin.png",
+      "chart_type": "Scatter Plot",
+      "title": "Tương quan Tỷ lệ giảm giá vs Biên lợi nhuận gộp từng giao dịch",
+      "unit": "Trục X: tỷ lệ 0–1 | Trục Y: tỷ lệ (g/r trên từng giao dịch)",
+      "scope": "N = 39,834 giao dịch COMPLETED có r > 0 (2025-01..2025-12)",
+      "interpretation": "Hệ số tương quan Pearson r = -0.9452 trên 39,834 cặp hợp lệ (phân biệt rõ với biên lợi nhuận tổng SUM(g)/SUM(r))."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "CP1": {
+    "checkpoint_id": "CP1",
+    "status": "APPROVED",
+    "approver": "Người dùng",
+    "timestamp": "2026-12-05T15:16:39.540556+00:00",
+    "reason": "Phê duyệt CP1 qua giao diện FreshFood Analytics.",
+    "run_id": "RUN-20261205-150912-D76394",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "rewind_stage": null
+  },
+  "CP2": {
+    "checkpoint_id": "CP2",
+    "status": "APPROVED",
+    "approver": "Người dùng",
+    "timestamp": "2026-12-05T15:16:44.238644+00:00",
+    "reason": "Phê duyệt CP2 qua giao diện FreshFood Analytics.",
+    "run_id": "RUN-20261205-150912-D76394",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "rewind_stage": null
+  },
+  "CP3": {
+    "checkpoint_id": "CP3",
+    "status": "APPROVED",
+    "approver": "Người dùng",
+    "timestamp": "2026-12-05T15:16:46.478927+00:00",
+    "reason": "Phê duyệt CP3 qua giao diện FreshFood Analytics.",
+    "run_id": "RUN-20261205-150912-D76394",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "rewind_stage": null
+  },
+  "CP4": {
+    "checkpoint_id": "CP4",
+    "status": "APPROVED",
+    "approver": "Người dùng",
+    "timestamp": "2026-12-05T14:05:28.591776+00:00",
+    "reason": "Phê duyệt kết quả KPI Engine và Diagnostic Analysis của Run ID RUN-20261205-135313-74D456, Data Version Hash 64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652.",
+    "run_id": "RUN-20261205-135313-74D456",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "rewind_stage": null
+  },
+  "CP5": {
+    "checkpoint_id": "CP5",
+    "status": "APPROVED",
+    "approver": "Người dùng",
+    "timestamp": "2026-12-05T15:16:48.729943+00:00",
+    "reason": "Phê duyệt CP5 qua giao diện FreshFood Analytics.",
+    "run_id": "RUN-20261205-150912-D76394",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "rewind_stage": null
+  }
+}

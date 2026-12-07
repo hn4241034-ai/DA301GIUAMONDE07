@@ -1,0 +1,8 @@
+kpi_name,value,target,variance,variance_pct,status,numerator,denominator,na_reason,unit,formula,source_data
+total_revenue,11885129350,12271337479,-386208129,-0.031472,BELOW_TARGET,11885129350,N/A,,VND,SUM(r),integrated.parquet
+total_cogs,9568028652,NA,NA,NA,COMPUTED,9568028652,N/A,,VND,"SUM(c), c = quantity * unit_cost nếu COMPLETED ngược lại 0",integrated.parquet
+total_gross_profit,2317100698,NA,NA,NA,COMPUTED,2317100698,N/A,TARGET_GROSS_PROFIT_NOT_IN_TARGETS_CSV,VND,SUM(g) = SUM(r - c),integrated.parquet
+gross_margin_total,0.194958,NA,NA,NA,COMPUTED,2317100698,11885129350,,ratio,SUM(g) / SUM(r),integrated.parquet
+avg_completed_tx_value,298366.45,NA,NA,NA,COMPUTED,11885129350,39834,,VND/transaction,SUM(r) / COUNT(COMPLETED),integrated.parquet
+target_achievement_rate,0.968528,1.000000,-0.031472,-0.031472,BELOW_TARGET,11885129350,12271337479,,ratio,SUM(r) / SUM(revenue_target),targets.csv LEFT JOIN aggregated integrated.parquet
+near_expiry_sales_ratio,0.261335,NA,NA,NA,COMPUTED,10410,39834,,ratio,COUNT(COMPLETED & shelf_days_remaining <= 3) / COUNT(COMPLETED),integrated.parquet

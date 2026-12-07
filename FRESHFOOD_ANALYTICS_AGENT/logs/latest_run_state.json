@@ -1,0 +1,123 @@
+{
+  "run_id": "RUN-20261205-170552-215C60",
+  "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+  "pipeline_status": "RELEASED",
+  "current_checkpoint": "CP5",
+  "checkpoint_status": "APPROVED",
+  "stages": [
+    {
+      "stage": "DATA_INGESTION",
+      "status": "COMPLETED",
+      "start_time": "2026-12-05T17:05:52.457180+00:00",
+      "end_time": "2026-12-05T17:05:53.366757+00:00",
+      "duration_ms": 911,
+      "error": null
+    },
+    {
+      "stage": "OFFICIAL_REPORT",
+      "status": "COMPLETED",
+      "start_time": "2026-12-05T17:05:53.396281+00:00",
+      "end_time": "2026-12-05T17:05:55.650192+00:00",
+      "duration_ms": 2258,
+      "error": null
+    }
+  ],
+  "outputs_summary": {
+    "integrity_status": "VERIFIED",
+    "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+    "official_report": {
+      "report_path": "C:\\Users\\cong chua sofia\\Downloads\\DE07\\FRESHFOOD_ANALYTICS_AGENT\\reports\\freshfood_analytics_report.md",
+      "report_status": "RELEASED",
+      "run_id": "RUN-20261205-170552-215C60",
+      "executive_charts": [
+        {
+          "filename": "kpi_monthly_actual_vs_target.png",
+          "title": "Doanh thu thực tế so với Chỉ tiêu theo tháng (2025)",
+          "unit": "Triệu VND",
+          "scope": "12 tháng năm 2025",
+          "source": "data/processed/kpi_by_dimensions.csv"
+        },
+        {
+          "filename": "diag_gp_delta_by_channel.png",
+          "title": "Biến động Lợi nhuận gộp Q4 vs Q3 theo Kênh bán (Chiều độc lập)",
+          "unit": "Triệu VND",
+          "scope": "Q3 vs Q4 2025 (30 cửa hàng chung)",
+          "source": "data/processed/diagnostic_gp_decomposition.json"
+        },
+        {
+          "filename": "diag_gp_delta_by_region.png",
+          "title": "Biến động Lợi nhuận gộp Q4 vs Q3 theo Khu vực (Chiều độc lập)",
+          "unit": "Triệu VND",
+          "scope": "Q3 vs Q4 2025 (30 cửa hàng chung)",
+          "source": "data/processed/diagnostic_gp_decomposition.json"
+        },
+        {
+          "filename": "diag_gp_delta_by_category.png",
+          "title": "Biến động Lợi nhuận gộp Q4 vs Q3 theo Nhóm hàng (Chiều độc lập)",
+          "unit": "Triệu VND",
+          "scope": "Q3 vs Q4 2025 (30 cửa hàng chung)",
+          "source": "data/processed/diagnostic_gp_decomposition.json"
+        },
+        {
+          "filename": "diag_near_expiry_margin_q3_q4.png",
+          "title": "Biên lợi nhuận gộp tổng: Nhóm Cận hạn vs Tiêu chuẩn (Q3 vs Q4 2025)",
+          "unit": "Phần trăm (%)",
+          "scope": "Q3 & Q4 2025 (30 cửa hàng chung)",
+          "source": "data/processed/diagnostic_near_expiry.csv"
+        }
+      ]
+    }
+  },
+  "hitl_states": {
+    "CP1": {
+      "checkpoint_id": "CP1",
+      "status": "APPROVED",
+      "approver": "Người dùng",
+      "timestamp": "2026-12-05T15:16:39.540556+00:00",
+      "reason": "Phê duyệt CP1 qua giao diện FreshFood Analytics.",
+      "run_id": "RUN-20261205-150912-D76394",
+      "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+      "rewind_stage": null
+    },
+    "CP2": {
+      "checkpoint_id": "CP2",
+      "status": "APPROVED",
+      "approver": "Người dùng",
+      "timestamp": "2026-12-05T15:16:44.238644+00:00",
+      "reason": "Phê duyệt CP2 qua giao diện FreshFood Analytics.",
+      "run_id": "RUN-20261205-150912-D76394",
+      "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+      "rewind_stage": null
+    },
+    "CP3": {
+      "checkpoint_id": "CP3",
+      "status": "APPROVED",
+      "approver": "Người dùng",
+      "timestamp": "2026-12-05T15:16:46.478927+00:00",
+      "reason": "Phê duyệt CP3 qua giao diện FreshFood Analytics.",
+      "run_id": "RUN-20261205-150912-D76394",
+      "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+      "rewind_stage": null
+    },
+    "CP4": {
+      "checkpoint_id": "CP4",
+      "status": "APPROVED",
+      "approver": "Người dùng",
+      "timestamp": "2026-12-05T14:05:28.591776+00:00",
+      "reason": "Phê duyệt kết quả KPI Engine và Diagnostic Analysis của Run ID RUN-20261205-135313-74D456, Data Version Hash 64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652.",
+      "run_id": "RUN-20261205-135313-74D456",
+      "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+      "rewind_stage": null
+    },
+    "CP5": {
+      "checkpoint_id": "CP5",
+      "status": "APPROVED",
+      "approver": "Người dùng",
+      "timestamp": "2026-12-05T15:16:48.729943+00:00",
+      "reason": "Phê duyệt CP5 qua giao diện FreshFood Analytics.",
+      "run_id": "RUN-20261205-150912-D76394",
+      "data_version": "64c2fc05b37b0a8c053daf85df3f325f5e1e7a90b336fd45967260f8e8e6d652",
+      "rewind_stage": null
+    }
+  }
+}

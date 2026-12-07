@@ -1,0 +1,116 @@
+[
+  {
+    "kpi_name": "total_revenue",
+    "business_definition": "Tổng doanh thu ghi nhận trên các giao dịch COMPLETED (không gồm VAT); CANCELLED và RETURNED ghi nhận 0.",
+    "formula": "SUM(r), trong đó r = round_half_up(quantity * unit_price * (1 - discount_rate), 0) nếu status == COMPLETED, ngược lại 0",
+    "numerator": "SUM(r)",
+    "denominator": "N/A (Additive sum)",
+    "aggregation_level": "Overall / Month-Store / Dimension",
+    "source_fields": [
+      "status",
+      "quantity",
+      "unit_price",
+      "discount_rate"
+    ],
+    "target": "SUM(revenue_target) từ targets.csv",
+    "unit": "VND",
+    "rounding_rule": "Decimal ROUND_HALF_UP đến 1 VND trên từng giao dịch COMPLETED",
+    "missing_data_handling": "Bản ghi thiếu trường số bị cách ly trước khi tính; store-month không có giao dịch ghi 0 doanh thu (phân biệt rõ ZERO_SALES).",
+    "source_document": "DATA_DICTIONARY (1).md"
+  },
+  {
+    "kpi_name": "total_gross_profit",
+    "business_definition": "Tổng lợi nhuận gộp ghi nhận (chưa trừ chi phí cố định, không gồm VAT).",
+    "formula": "SUM(g), trong đó g = r - c và c = quantity * unit_cost nếu COMPLETED, ngược lại 0",
+    "numerator": "SUM(g)",
+    "denominator": "N/A (Additive sum)",
+    "aggregation_level": "Overall / Month-Store / Dimension",
+    "source_fields": [
+      "status",
+      "quantity",
+      "unit_price",
+      "unit_cost",
+      "discount_rate"
+    ],
+    "target": "Không có chỉ tiêu riêng trong targets.csv",
+    "unit": "VND",
+    "rounding_rule": "Decimal chính xác (r đã làm tròn ROUND_HALF_UP đến 1 VND)",
+    "missing_data_handling": "Không tự bù unit_cost hoặc unit_price.",
+    "source_document": "DATA_DICTIONARY (1).md"
+  },
+  {
+    "kpi_name": "gross_margin_total",
+    "business_definition": "Biên lợi nhuận gộp tổng hợp (tỷ lệ của tổng; không lấy trung bình biên từng giao dịch).",
+    "formula": "SUM(g) / SUM(r)",
+    "numerator": "SUM(g)",
+    "denominator": "SUM(r)",
+    "aggregation_level": "Overall / Month-Store / Dimension",
+    "source_fields": [
+      "status",
+      "quantity",
+      "unit_price",
+      "unit_cost",
+      "discount_rate"
+    ],
+    "target": "Không có chỉ tiêu riêng trong targets.csv",
+    "unit": "ratio (0..1 / %)",
+    "rounding_rule": "Decimal chính xác; hiển thị 6 chữ số thập phân (hoặc % 2 chữ số)",
+    "missing_data_handling": "Mẫu số SUM(r) == 0 trả về NA kèm na_reason; không biến NA thành 0.",
+    "source_document": "DATA_DICTIONARY (1).md"
+  },
+  {
+    "kpi_name": "avg_completed_tx_value",
+    "business_definition": "Giá trị giao dịch hoàn tất bình quân.",
+    "formula": "SUM(r) / COUNT(COMPLETED)",
+    "numerator": "SUM(r)",
+    "denominator": "COUNT(status == 'COMPLETED')",
+    "aggregation_level": "Overall / Month-Store / Dimension",
+    "source_fields": [
+      "status",
+      "quantity",
+      "unit_price",
+      "discount_rate"
+    ],
+    "target": "Không có chỉ tiêu riêng trong targets.csv",
+    "unit": "VND / transaction",
+    "rounding_rule": "Decimal chính xác; hiển thị 2 chữ số thập phân",
+    "missing_data_handling": "Mẫu số COUNT(COMPLETED) == 0 trả về NA kèm na_reason.",
+    "source_document": "DATA_DICTIONARY (1).md"
+  },
+  {
+    "kpi_name": "target_achievement_rate",
+    "business_definition": "Tỷ lệ hoàn thành chỉ tiêu doanh thu tại cùng cấp tháng–đơn vị hoặc tổng hợp hợp lệ (tỷ lệ của tổng).",
+    "formula": "SUM(r) / SUM(revenue_target)",
+    "numerator": "SUM(r)",
+    "denominator": "SUM(revenue_target) từ targets.csv",
+    "aggregation_level": "Month-Store (targets.csv làm bảng cơ sở LEFT JOIN) / Overall 2025",
+    "source_fields": [
+      "record_date",
+      "store_id",
+      "revenue_dec",
+      "targets.revenue_target"
+    ],
+    "target": "1.0 (100%)",
+    "unit": "ratio (%)",
+    "rounding_rule": "Decimal chính xác; không lấy trung bình các tỷ lệ tháng–đơn vị",
+    "missing_data_handling": "Mẫu số SUM(revenue_target) == 0 hoặc kỳ không có chỉ tiêu (VD: 2026-01) trả về NA kèm na_reason.",
+    "source_document": "DATA_DICTIONARY (1).md"
+  },
+  {
+    "kpi_name": "near_expiry_sales_ratio",
+    "business_definition": "KPI riêng Đề 07: Tỷ trọng giao dịch bán cận hạn (số ngày còn hạn <= 3) trong tổng giao dịch hoàn tất.",
+    "formula": "COUNT(COMPLETED với shelf_days_remaining <= 3) / COUNT(COMPLETED)",
+    "numerator": "COUNT(status == 'COMPLETED' AND shelf_days_remaining <= 3)",
+    "denominator": "COUNT(status == 'COMPLETED')",
+    "aggregation_level": "Overall / Month-Store / Dimension",
+    "source_fields": [
+      "status",
+      "shelf_days_remaining"
+    ],
+    "target": "Theo dõi rủi ro hạn sử dụng (không có ngưỡng cố định trong targets.csv)",
+    "unit": "ratio (0..1 / %)",
+    "rounding_rule": "Decimal chính xác",
+    "missing_data_handling": "Mẫu số COUNT(COMPLETED) == 0 trả về NA kèm na_reason; công bố rõ số bản ghi thiếu shelf_days_remaining.",
+    "source_document": "DATA_DICTIONARY (1).md"
+  }
+]
